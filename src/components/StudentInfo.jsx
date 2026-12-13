@@ -1,6 +1,3 @@
-
-const data = ["Name", "Age", "Email", "Role", "Github", "Parent Facebook", "Student Facebook", "Group", "Speed", "Github Last Update"];
-
 const StudentInfo = ({ setIsSelected, setIsInfo, student, setIsConfirmBox }) => {
 
     return (
@@ -24,34 +21,6 @@ const StudentInfo = ({ setIsSelected, setIsInfo, student, setIsConfirmBox }) => 
                 </div>
             </div>
             <div className="border-div"></div>
-            {/* {
-                Object.keys(student).map((curValue, index) => {
-                    if(curValue !== "id") {
-                        if(curValue in ["studentLink", "github", "parentLink"]) {
-                            return (
-                                <>
-                                    <div key={student.curValue} className="info">
-                                        <p>{data[index]}</p>
-                                        <p className="links"><a href={student[curValue]} target="_blank">{data[index]}</a></p>
-                                    </div>
-                                    <div className="border-div"></div>
-                                </>
-                            );
-                        }
-    
-                        return (
-                            <>
-                                <div key={student.curValue} className="info">
-                                    <p>{data[index]}</p>
-                                    <p>{student[curValue]}</p>
-                                </div>
-                                <div className="border-div"></div>
-                            </>
-                        );
-                    }
-
-                })
-            } */}
             <div className="info">
                 <p>Name</p>
                 <p>{student.fullname}</p>

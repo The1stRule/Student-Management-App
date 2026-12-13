@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 
-const role = ["Student", "M-Leader", "Leader", "L Control", "G Kontrol", "Asistent", "Mentor"];
+const role = ["Student", "M-Leader", "Leader", "L Control", "G Control", "Assistant", "Mentor"];
 
 const EditStudentInfo = ({ setIsSelected, setIsInfo, selectedStudent, setCurUser }) => {
 

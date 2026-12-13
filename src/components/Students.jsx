@@ -9,7 +9,7 @@ const searchBy = ["fullname", "role", "email", "age", "studentLink", "github", "
 
 const Students = ({ curUserList }) => {
     const [curUser, setCurUser] = curUserList; // app კომპონენტიდან წამოღებული curUser მდგომარეობის და მის set-ერ ფუნქციის დესტრუქცია
-    const [isSelected, setIsSelected] = useState(false); // არჩეულია არის თუ არა მოსწავლე, საჭიროა რომ გამოვიტანო მისი დეტალური ინფო
+    const [isSelected, setIsSelected] = useState(false); // არჩეული არის თუ არა მოსწავლე, საჭიროა რომ გამოვიტანო მისი დეტალური ინფო
     const [isConfirmBox, setIsConfirmBox] = useState(false); // გამოჩნდეს confirmbox-ი, მოსწავლის წაშლის ღილაკზე დაჭერისას
     const [student, setStudent] = useState({}); // სხვა კომპონენტვისთვის გადასაცემად(არჩეული მოსწავლის ობიექტი)
     const [isInfo, setIsInfo] = useState(true); // გამოაჩინოს StudetnInfo თუ EditStudentInfo
@@ -77,7 +77,7 @@ const Students = ({ curUserList }) => {
             <div className="border-div"></div>
             <div className="inputs">
                 <div id="search-div">
-                    <input type="text" onChange={handleChange} name="fullname" maxLength="25" placeholder="student name..." />
+                    <input type="text" onChange={handleChange} name="fullname" maxLength="25" placeholder={`student ${filterKey}...`} />
                     <select name="role" className="select" onChange={selectChange} value={filterKey}>
                         {
                             searchBy.map((curValue, index) => {
@@ -134,7 +134,7 @@ const Students = ({ curUserList }) => {
                                                 </div>
                                             </td>
                                             <td className="links"><a href={curValue.leaderId} target="_blank">leaderID</a></td>
-                                            <td className="links"><a href={curValue.parentLink} target="_blank">parenLink</a></td>
+                                            <td className="links"><a href={curValue.parentLink} target="_blank">Parent</a></td>
                                         </tr>
                                     );
                                 })

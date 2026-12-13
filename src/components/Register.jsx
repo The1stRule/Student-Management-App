@@ -62,7 +62,7 @@ const Register = ({ usersList }) => {
                     </div>
                     <button className="green-btn">Register</button>
                     <p>Already have an account? <span><Link to="/authorization">Sign In</Link></span></p>
-                    <p className="error-p">{ isError ? "Email is already existed" : ""}</p>
+                    <p className="error-p">{ isError ? "Email already exists" : ""}</p>
                 </form>
             </div>
         </div>

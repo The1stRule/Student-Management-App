@@ -5,7 +5,7 @@ const Authorization = ({ users, setCurUser }) => {
     const [isError, setIsError] = useState(false);
     const navigate = useNavigate();
 
-    const handleSumbit = (e) => {
+    const handleSubmit = (e) => {
         e.preventDefault();
 
         const email = e.target.email.value;
@@ -17,6 +17,7 @@ const Authorization = ({ users, setCurUser }) => {
                 setIsError(false);
                 setCurUser(user);
                 navigate("/");
+                return;
             }
         }
 
@@ -28,7 +29,7 @@ const Authorization = ({ users, setCurUser }) => {
             <img src="./images/logo.png" alt="logo" />
             <div className="reg-log-div">
                 <h1>Goal-Oriented-Academy</h1>
-                <form onSubmit={handleSumbit}>
+                <form onSubmit={handleSubmit}>
                     <h2 style={{textAlign: "center"}}>Authorization</h2>
                     <div className="input-div">
                         <label htmlFor="email">Email:</label>
